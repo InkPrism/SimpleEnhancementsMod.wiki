@@ -1,0 +1,1 @@
+![](http://dotsilver.net/r/cem/cem-crafting.png)
