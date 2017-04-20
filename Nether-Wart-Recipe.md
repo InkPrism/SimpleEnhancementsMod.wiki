@@ -1,0 +1,1 @@
+![](http://dotsilver.net/r/cnwm/cnwm-crafting.png)
