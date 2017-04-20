@@ -1,0 +1,1 @@
+![](http://dotsilver.net/r/cbm/cbm-crafting.jpg)
