@@ -1,0 +1,1 @@
+![](http://dotsilver.net/r/crhm/crhm-crafting.png)
