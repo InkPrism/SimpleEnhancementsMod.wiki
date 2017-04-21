@@ -1,4 +1,4 @@
-Note: The pickaxes have the same "skills" as a stone pickaxe  
+Note: The tools have the same durabilities, harvest levels, etc. as stone tools. 
 ![](http://dotsilver.net/r/simpleenhancements/adg_pickaxes.gif)  
 ![](http://dotsilver.net/r/simpleenhancements/adg_swords.gif)  
 ![](http://dotsilver.net/r/simpleenhancements/adg_axes.gif)  
