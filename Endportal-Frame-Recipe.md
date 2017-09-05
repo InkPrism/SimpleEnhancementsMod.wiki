@@ -1,1 +1,1 @@
-![](http://dotsilver.net/r/cem/cem-crafting.png)
+![](http://dotsilver.net/projects/games/minecraft/mods/r/cem/cem-crafting.png)
