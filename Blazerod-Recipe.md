@@ -1,1 +1,1 @@
-![](http://dotsilver.net/r/cbm/cbm-crafting.jpg)
+![](http://dotsilver.net/projects/games/minecraft/mods/r/cbm/cbm-crafting.jpg)
