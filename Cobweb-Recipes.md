@@ -1,1 +1,1 @@
-![](http://dotsilver.net/r/ccwm/ccwm-all.png)
+![](http://dotsilver.net/projects/games/minecraft/mods/r/ccwm/ccwm-all.png)
