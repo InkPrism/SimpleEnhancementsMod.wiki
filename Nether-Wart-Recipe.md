@@ -1,1 +1,1 @@
-![](http://dotsilver.net/r/cnwm/cnwm-crafting.png)
+![](http://dotsilver.net/projects/games/minecraft/mods/r/cnwm/cnwm-crafting.png)
